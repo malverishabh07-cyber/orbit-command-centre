@@ -1,5 +1,7 @@
 # ORBIT — Your Universe. Your Momentum.
 
+**Live Demo:** https://orbit-command-centre-six.vercel.app
+
 A futuristic, space-inspired personal productivity command centre built with **React**, **TanStack Start**, **Vite**, **TypeScript**, **Tailwind CSS**, **Framer Motion**, **Three.js**, **Recharts**, and **Supabase**.
 
 ## Features
@@ -33,4 +35,5 @@ npm run dev
 ```
 
 ## Deployment
-Configured for **Vercel** via `nitro: { preset: "vercel" }` in `vite.config.ts`.
+Deployed on **Vercel** via `nitro: { preset: "vercel" }` in `vite.config.ts`:
+- Production: https://orbit-command-centre-six.vercel.app
